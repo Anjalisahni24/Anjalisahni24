@@ -1,15 +1,9 @@
-### Hello world, I'm Anjali Sahni 👋 and I am a
-
-![typing svg](https://readme-typing-svg.demolab.com?font=Roboto&size=30&pause=1000&color=7B3FE4&width=500&lines=Software+Developer;AI+%26+ML+Engineer;Full-Stack+Developer;Open-Source+Contributor)
-
-
 <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
 
-<div align="center">
+
 
 <div align="center"><img width="100%" src="./assets/hero.svg" alt="Anjali Sahni — The Engineering Universe"/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512B81,100:A855F7&height=230&section=header&text=Anjali%20Sahni&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%20×%20%20Artificial%20Intelligence&descAlignY=58&descSize=17"/>
-
+<h2 align="center">SOFTWARE DEVELOPER &nbsp;✦&nbsp; AI/ML ENGINEERING</h2>
 <a href="https://github.com/Anjalisahni24">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Building+systems.+Engineering+intelligence.;Software+Engineer+%7C+AI+Developer;Backend+%7C+Full-Stack+%7C+Agentic+AI;Turning+complexity+into+clean+code.;Always+learning.+Always+building." alt="Typing SVG"/>
 </a>
@@ -58,18 +52,12 @@ class Anjali:
         self.education = "B.Tech CSE | Class of 2027"
 
         self.interests = [
+            "Machine Learning",
+            "Software Development",
             "Backend Engineering",
             "Full-Stack Development",
             "Agentic AI",
-            "Machine Learning",
             "System Design"
-        ]
-
-        self.currently_building = "Zentro"
-        self.currently_learning = [
-            "Scalable System Architecture",
-            "AI Engineering",
-            "Advanced Data Structures"
         ]
 
         self.fuel = ["Coffee", "Curiosity", "Cats"]
@@ -114,7 +102,7 @@ me = Anjali()
 - Integrated Gemini and Groq into AI-powered recommendation workflows.
 - Developed automated LinkedIn content publishing functionality.
 
-`React Native` `REST APIs` `OAuth 2.0` `LLMs`
+`React Native` `REST APIs` `OAuth 2.0` `LLMs` `Multiple AI agents`
 
 </td>
 </tr>
@@ -432,7 +420,8 @@ An intelligent mobile application for discovering, personalizing and generating 
 
 ### 🏆 Achievements
 
-- Microsoft Imagine Cup — Top 100
+- CodeCrafters Technical Team Co-head - 2025
+- Head of Technical Team - Legal Tea
 - BharatTech 2.0 — Top 10 Teams
 - GirlScript Summer of Code 2025
 - 8 merged open-source pull requests
@@ -444,7 +433,7 @@ An intelligent mobile application for discovering, personalizing and generating 
 
 ### 🎓 Learning & Leadership
 
-- McKinsey Forward Program — Completed
+- McKinsey Forward Program 2026
 - Aspire Leaders Program 2026
 - Google Cloud — Generative AI & LLMs
 - AWS Cloud Practitioner Essentials
@@ -483,6 +472,7 @@ current_focus:
 
   career:
     - Software Engineering
+    - Machine Learning Engineering
     - Backend and Full-Stack Development
     - Applied AI Engineering
 
@@ -534,7 +524,6 @@ current_focus:
 
 </div>
 
-<!-- Enable this section after setting up the snake workflow.
 
 ### Contribution Snake
 
@@ -559,7 +548,7 @@ current_focus:
 When I'm not building software, I'm probably:
 
 - Overthinking an algorithm that already works.
-- Reading about technology, business, or something completely unrelated.
+- Doomscrolling either Instagram (Dopamine rush) or Linkedin (High Cortisol)
 - Spending time with my cats.
 - Convincing myself that one more coffee is a reasonable engineering decision.
 - Planning my next project before finishing the current one.
@@ -574,7 +563,7 @@ I believe the best engineers aren't the ones who know everything — they're the
 
 ## Let's Build Something Meaningful.
 
-I'm open to software engineering opportunities, AI collaborations, open-source projects, and conversations about building better technology.
+I'm open to software engineering opportunities, ML Engineering, AI collaborations, open-source projects, and conversations about building better technolog.
 
 <br/>
 
@@ -599,100 +588,3 @@ I'm open to software engineering opportunities, AI collaborations, open-source p
 </div>
 
 -----
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/61057666/169029838-74df663d-2e62-4d77-bdff-b43f7d63f00f.png" />
-</p>
-
------
-
-![profile count](https://komarev.com/ghpvc/?username=Anjalisahni24&color=red)&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/Anjalisahni24?label=follow&style=social)](https://github.com/Anjalisahni24)&nbsp;
-
-<h1 align="center">👩🏻‍💻 About Me </h1>
-
-💡 &nbsp; I’m a **pre-final year Computer Science Engineering student** who likes code that actually makes sense — readable, structured, and not held together by hope and comments.
-
-🌱 &nbsp; I build things across **software development and machine learning**, from performance-focused frontend work to ML systems. If it ships, scales, and doesn’t break mysteriously at 2 AM, I’m happy.
-
-✍️ &nbsp; When I’m not debugging, I’m probably overthinking Algorithms, polishing edge cases, reading, playing with my cats or convincing myself *one more coffee* is not necessary (it usually is).
-
-💬 &nbsp; Always down to talk code, projects, ideas, or why “it worked on my machine” is not a valid excuse.
-
------
-
-<h1 align="center">📫 How to reach me </h1>
-
-
-<a href="https://www.linkedin.com/in/anjali-sahni-481b44238/">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/>
-</a>&nbsp;
-<a href="mailto:24anjalisahni@gmail.com">
-  <img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/>
-</a>&nbsp;
-<a href="https://github.com/Anjalisahni24">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
-</a>&nbsp;
-<a href="https://x.com/24anjalisahni">
-  <img alt="X" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white"/>
-</a>
-
------
-<h1 align="center">🛠️ Languages & Tools  </h1>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,javascript,html,css&theme=light" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi&theme=light" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,sqlite&theme=light" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,linux,bash&theme=light" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,wordpress,androidstudio&theme=light" />
-   <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="48"/>
-</p>
-
-<p align="center">
-
-  <!-- ML / Data -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48"/>
-
-  <!-- Platforms / Tools -->
-  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="48"/>
-  <img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="48"/>
- 
-</p>
-
-
-
------
-
-<h1 align="center">GitHub Stats</h1>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Anjalisahni24&theme=highcontrast)](https://github.com/Anjalisahni24)
-
-</div>
-
-<img align="left" alt="Anjali's GitHub Stats"
-     src="https://github-readme-stats.vercel.app/api?username=Anjalisahni24&show_icons=true&theme=dark"
-     width="50%" />
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anjalisahni24&layout=compact&theme=dark&cache_seconds=1800)
-
-
-<br clear="all" />
