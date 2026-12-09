@@ -304,32 +304,36 @@ An edge AI application designed to identify emergency audio events using on-devi
 
 </td>
 
+
 <td valign="top">
 
-<h3 align="center">✦ POSTMATCH</h3>
+<h3 align="center">✦ NETRA LENS</h3>
 
 <p align="center">
-<b>AI-Powered Content Discovery</b>
+<b>AI-Powered Assistive Navigation</b>
 </p>
 
-An intelligent mobile application for discovering, personalizing and generating professional content.
+An intelligent assistive technology project designed to empower visually impaired individuals through computer vision and AI-assisted navigation.
 
-- Personalized content recommendations
-- LLM-powered content generation
-- Interactive swipe-based discovery
-- Cross-platform mobile architecture
+- AI-powered environmental perception
+- Computer vision for obstacle awareness
+- Assistive navigation
+- Accessibility-first design
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,ts,javascript&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+<img src="https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Assistive_AI-A855F7?style=flat-square"/>
 </p>
 
 <p align="center">
-<a href="https://github.com/Anjalisahni24?tab=repositories&q=postmatch">
+<a href="https://github.com/Anjalisahni24?tab=repositories&q=netra">
 <img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
 </td>
+
 </tr>
 </table>
 
