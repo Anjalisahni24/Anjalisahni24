@@ -499,13 +499,13 @@ current_focus:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Anjalisahni24&show_icons=true&theme=transparent&title_color=C084FC&icon_color=A855F7&text_color=9CA3AF&border_color=30363D&bg_color=00000000&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Anjalisahni24&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=Anjalisahni24&theme=transparent&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=C084FC&sideNums=C084FC&border=30363D"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=Anjalisahni24&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjalisahni24&layout=compact&theme=transparent&title_color=C084FC&text_color=9CA3AF&border_color=30363D&bg_color=00000000&langs_count=8"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjalisahni24&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 </div>
 
@@ -513,7 +513,7 @@ current_focus:
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalisahni24&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=Anjali's%20Contribution%20Graph"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anjalisahni24&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity"/>
 
 </div>
 
@@ -524,6 +524,7 @@ current_focus:
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anjalisahni24&theme=tokyonight"/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anjalisahni24&theme=tokyonight"/>
+
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Anjalisahni24&theme=tokyonight&utcOffset=5.5"/>
 
 </div>
